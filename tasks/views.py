@@ -123,15 +123,15 @@ def tasks_completed(request):
     return render(request, 'tasks.html',{'tasks':tasks,  'tipopagina':'Tareas Completadas'})
 
 
-"""from django.contrib.auth import get_user_model
+from django.contrib.auth import get_user_model
 
 User = get_user_model()
 
 if not User.objects.filter(username='admin').exists():
-    User.objects.create_superuser('admin', 'admin@example.com', 'admin_password')
+    User.objects.create_superuser('Superadmin', 'admin@example.com', 'admin_password_pro')
     print('Superusuario creado')
 else:
-    print('El superusuario ya existe')"""
+    print('El superusuario ya existe')
 
 
 
